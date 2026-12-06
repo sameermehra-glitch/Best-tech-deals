@@ -266,12 +266,13 @@ PRODUCTS = [
         "live": True
     },
     {
-        "title": "Noise ColorFit Pro 5",
-        "price": "₹1,799",
-        "category": "Smart Watches",
-        "desc": "1.69 inch display, SpO2, 7 days battery, IP68 water resistant, 100+ sports modes",
-        "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80",
-        "link": "https://amazon.in",
+        "title": "ABSOLUTE DEFENSE
+Hood Hoodie Sweatshirt Men Boy Latest Causal Stylish Beige Black Blue Brown Pink White Lavender Maro",
+        "price": "₹399",
+        "category": "winter",
+        "desc": "MADE YOUR WINTER CRAZY",
+        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/81dPK39mKQL._SX679_.jpg",
+        "link": "https://link.amazon/B02FrTAp1",
         "live": True
     },
     {
