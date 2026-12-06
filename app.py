@@ -243,7 +243,7 @@ PRODUCTS = [
         "price": "₹900",
         "category": "Smart Watches",
         "desc": "TOP BATTERY BACKUP,WITH URR NIGHT READING",
-        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/Screenshot_20261206_114828.jpg",
+        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/41MROCQCX4L._MCnd_AC_ (1).jpg",
         "link": "https://link.amazon/B0hpM1ykc",  # <-- Apna Amazon Affiliate link yahan daalo
         "live": True
     },
