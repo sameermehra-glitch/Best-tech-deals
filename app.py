@@ -239,12 +239,12 @@ st.markdown('</div>', unsafe_allow_html=True)
 # Ye wahan images daalo jo GitHub mein upload karoge (Niche tareeka padho)
 PRODUCTS = [
     {
-        "title": "boAt Smart Watch X",
-        "price": "₹1,999",
+        "title": "Rechargeable LED Book Reading Light with Timer Display, Acrylic Lamp | 3 Color Temperature Modes, Adjustable Brightness, Portable Eye Protection Light, For Reading in Bed, Home, Office & Study",
+        "price": "₹900",
         "category": "Smart Watches",
-        "desc": "Bluetooth calling, heart rate sensor, 7 days battery, 1.69 inch AMOLED display",
+        "desc": "TOP BATTERY BACKUP,WITH URR NIGHT READING",
         "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/Screenshot_20261206_114828.jpg",
-        "link": "https://amazon.in",  # <-- Apna Amazon Affiliate link yahan daalo
+        "link": "https://link.amazon/B0hpM1ykc",  # <-- Apna Amazon Affiliate link yahan daalo
         "live": True
     },
     {
