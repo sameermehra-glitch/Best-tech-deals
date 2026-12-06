@@ -257,13 +257,13 @@ PRODUCTS = [
         "live": True
     },
     {
-        "title": "Mi Power Bank 20000mAh",
-        "price": "₹1,499",
-        "category": "Accessories",
-        "desc": "Fast charging, dual USB output, Li-Polymer battery, slim pocket design",
+        "title": "PREMIUM SHIRT",
+        "price": "₹200",
+        "category": "clothes",
+        "desc": "GO WITH TREND PREMIUM TRENDING SHIRT",
         "image": "https://images.unsplash.com/photo-1604734670896-9e86d8875e2e?auto=format&fit=crop&w=600&q=80",
-        "link": "https://amazon.in",
-        "live": False
+        "link": "https://link.amazon/B032wIetB",
+        "live": True
     },
     {
         "title": "Noise ColorFit Pro 5",
