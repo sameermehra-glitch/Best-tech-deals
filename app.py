@@ -205,6 +205,7 @@ st.markdown("""
     box-shadow: 0 0 40px rgba(255, 0, 85, 0.4);
 }
 
+/* Image with Fallback */
 .product-image {
     width: 100%;
     height: 190px;
@@ -213,6 +214,24 @@ st.markdown("""
     margin-bottom: 12px;
     background: #000;
     border: 1px solid #222;
+    display: block;
+}
+
+/* Placeholder style for broken images */
+.img-placeholder {
+    width: 100%;
+    height: 190px;
+    background: linear-gradient(135deg, #1a1a2e, #0f0f1a);
+    border-radius: 12px;
+    border: 1px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 12px;
 }
 
 .category-badge {
@@ -306,10 +325,6 @@ st.markdown("""
     line-height: 1.5;
     text-align: center;
 }
-
-.bg-grid {
-    z-index: -1;
-}
 </style>
 <div class="bg-grid"></div>
 """, unsafe_allow_html=True)
@@ -347,10 +362,9 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# Small JS countdown (harms nothing, runs in browser)
 st.components.v1.html("""
 <script>
-const countDownDate = new Date().getTime() + (5 * 60 * 60 * 1000); // 5 hours from now
+const countDownDate = new Date().getTime() + (5 * 60 * 60 * 1000);
 const x = setInterval(function() {
     const now = new Date().getTime();
     const distance = countDownDate - now;
@@ -383,6 +397,7 @@ with col_cat:
 st.markdown('</div>', unsafe_allow_html=True)
 
 # ==================== PRODUCT DATA ====================
+# NOTE: Apne GitHub se images ka link yahan daalo (Niche tareeka padho)
 products = [
     {
         "title": "boAt Smart Watch X",
@@ -504,6 +519,19 @@ for p in products:
 
 st.write(f"**🔥 Showing {len(filtered)} results**")
 
+# ==================== IMAGE RENDER HELPER ====================
+def render_image(image_url):
+    """Image render karega agar broken hoga toh placeholder dikhayega"""
+    return f"""
+    <img src="{image_url}" 
+         class="product-image" 
+         onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').style.display='flex';"
+         alt="Product">
+    <div class="img-placeholder" style="display:none;">
+        ❌ Image Not Available
+    </div>
+    """
+
 # ==================== LIVE DEALS GRID (Top) ====================
 live_products = [p for p in filtered if p["is_live"]]
 if live_products:
@@ -520,7 +548,7 @@ if live_products:
             st.markdown(f"""
             <div class="product-card live-deal">
                 <div class="live-tag">LIVE</div>
-                <img src="{p['image']}" class="product-image" alt="{p['title']}">
+                {render_image(p['image'])}
                 <span class="category-badge">{p['category']}</span>
                 <div class="title">{p['title']}</div>
                 <div class="price">{p['price']}</div>
@@ -541,11 +569,11 @@ st.markdown("""
 cols = st.columns(3)
 for idx, p in enumerate(filtered):
     if p["is_live"]:
-        continue  # Already shown above
+        continue
     with cols[idx % 3]:
         st.markdown(f"""
         <div class="product-card">
-            <img src="{p['image']}" class="product-image" alt="{p['title']}">
+            {render_image(p['image'])}
             <span class="category-badge">{p['category']}</span>
             <div class="title">{p['title']}</div>
             <div class="price">{p['price']}</div>
