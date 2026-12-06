@@ -248,12 +248,12 @@ PRODUCTS = [
         "live": True
     },
     {
-        "title": "Realme Buds Air 5",
-        "price": "₹999",
-        "category": "Headphones",
-        "desc": "ANC, 25 hours playtime, deep bass, Bluetooth 5.3, gaming mode",
+        "title": "Webstar Shiva Smoke Fountain Polyresin Back Flow shivling Incense Holder with 10 Back Flow Incense Cones | (Back Flow Fountain Home Decor-1-Pcs+10 Cones)",
+        "price": "₹499",
+        "category": "bhakti",
+        "desc": "SHANKAR SHIV",
         "image": "https://images.unsplash.com/photo-1590857734018-951e90459f4d?auto=format&fit=crop&w=600&q=80",
-        "link": "https://amazon.in",
+        "link": "https://link.amazon/B0gVz7Xs5",
         "live": True
     },
     {
