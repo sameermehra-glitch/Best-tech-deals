@@ -261,7 +261,7 @@ PRODUCTS = [
         "price": "₹200",
         "category": "clothes",
         "desc": "GO WITH TREND PREMIUM TRENDING SHIRT",
-        "image": "https://images.unsplash.com/photo-1604734670896-9e86d8875e2e?auto=format&fit=crop&w=600&q=80",
+        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/IMG_20261206_165644_571.jpg",
         "link": "https://link.amazon/B032wIetB",
         "live": True
     },
