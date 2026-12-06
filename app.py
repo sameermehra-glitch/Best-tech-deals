@@ -266,8 +266,7 @@ PRODUCTS = [
         "live": True
     },
     {
-        "title": "ABSOLUTE DEFENSE
-Hood Hoodie Sweatshirt Men Boy Latest Causal Stylish Beige Black Blue Brown Pink White Lavender Maro",
+        "title": "ABSOLUTE DEFENSE Hood Hoodie Sweatshirt Men Boy Latest Causal Stylish Beige Black Blue Brown Pink White Lavender Maro",
         "price": "₹399",
         "category": "winter",
         "desc": "MADE YOUR WINTER CRAZY",
