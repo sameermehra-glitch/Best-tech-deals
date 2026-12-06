@@ -12,7 +12,7 @@ products = [
         "category": "Electronics",
         "price": "₹900",
         "description": "NIGHT READING LIGHT IN LOW BUDGET.",
-        "image": "https://m.media-amazon.com/images/I/51ZY+G1kGEL._SX300_.jpg",
+        "image": "https://www.amazon.in/mh?ref_=nb_sb_ss_di_ci_mcx_mi_ci-mcx-ksf-of-nv1_2&sf=F4&s=B0H4RCN4MQ&ip=false&am=true&crid=1NOO0JZFVRIQE",
         "affiliate_link": "https://amazon.in/dp/B0XXXXXXX?tag=YOURTAG-21"
     },
     {
