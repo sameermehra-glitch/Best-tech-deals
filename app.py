@@ -243,7 +243,7 @@ PRODUCTS = [
         "price": "₹1,999",
         "category": "Smart Watches",
         "desc": "Bluetooth calling, heart rate sensor, 7 days battery, 1.69 inch AMOLED display",
-        "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=600&q=80",
+        "image": "https://github.com/sameermehra-glitch/Best-tech-deals/blob/main/Screenshot_20261206_114828.jpg",
         "link": "https://amazon.in",  # <-- Apna Amazon Affiliate link yahan daalo
         "live": True
     },
