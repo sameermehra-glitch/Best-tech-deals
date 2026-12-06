@@ -298,15 +298,15 @@ PRODUCTS = [
         "category": "Headphones",
         "desc": "12.4mm drivers, 30 hours playtime, quick charge, IP55 rated, deep bass",
         "image": "https://images.unsplash.com/photo-1606220500447-2b860703ee1b?auto=format&fit=crop&w=600&q=80",
-        "link": "https://amazon.in",
+        "link": "https://link.amazon/B04ZznOjX",
         "live": True
     },
     {
-        "title": "JBL Go 3 Speaker",
-        "price": "₹2,499",
-        "category": "Headphones",
-        "desc": "Portable Bluetooth speaker, IP67 waterproof, 5 hours playtime, bold design",
-        "image": "https://images.unsplash.com/photo-1608043152267-03ba7767cae3?auto=format&fit=crop&w=600&q=80",
+        "title": "HEART NECK BRACELET",
+        "price": "₹99",
+        "category": "",
+        "desc": "PREMIUM SHINY LOOK",
+        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/51SIx0vxROL._SY695_.jpg",
         "link": "https://amazon.in",
         "live": True
     },
