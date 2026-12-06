@@ -1,12 +1,12 @@
 products = [
     {
         "id": 1,
-        "title": "boAt Airdopes 141 Bluetooth Earbuds",
+        "title": "Rechargeable LED Book Reading Light with Timer Display, Acrylic Lamp | 3 Color Temperature Modes, Adjustable Brightness, Portable Eye Protection Light, For Reading in Bed, Home, Office ",
         "category": "Electronics",
         "price": "₹1,299",
-        "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2f87?auto=format&fit=crop&w=500&q=80",
-        "affiliate_link": "https://amazon.in/your-boat-airdopes-link",
-        "description": "Best budget earbuds with deep bass and long battery."
+        "image": "https://www.amazon.in/mh?ref_=nb_sb_ss_di_ci_mcx_mi_ci-mcx-ksf-of-nv1_2&sf=F4&s=B0H4RCN4MQ&ip=false&am=true&crid=1NOO0JZFVRIQE",
+        "affiliate_link": "https://link.amazon/B0309OfJN",
+        "description": "READING WITH RGB LIGHT /HOME /WORK"
     },
     {
         "id": 2,
