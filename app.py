@@ -252,7 +252,7 @@ PRODUCTS = [
         "price": "₹499",
         "category": "bhakti",
         "desc": "SHANKAR SHIV",
-        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/images/51YM27MO+IL._SX679_.jpg",
+        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/51YM27MO+IL._SX679_.jpg",
         "link": "https://link.amazon/B0gVz7Xs5",
         "live": True
     },
