@@ -275,12 +275,12 @@ PRODUCTS = [
         "live": True
     },
     {
-        "title": "Redmi Earbuds S",
+        "title": "Name Velvet Jewelry Box & 12 Pairs Earring for women's and girls",
         "price": "₹799",
         "category": "Headphones",
         "desc": "Bluetooth 5.2, touch control, IPX4 water resistant, 20 hours playtime with case",
-        "image": "https://images.unsplash.com/photo-1583394838336-acd977476f09?auto=format&fit=crop&w=600&q=80",
-        "link": "https://amazon.in",
+        "image": "https://raw.githubusercontent.com/sameermehra-glitch/Best-tech-deals/main/images/91Sx94NjfXL._SX695_.jpg",
+        "link": "https://link.amazon/B0fkeIzsT",
         "live": False
     },
     {
